@@ -2367,7 +2367,7 @@ export default {
 
       const builtInProxy = (DEFAULT_AI_PROXY_URL || '').trim();
       const effectiveProxy = savedProxy || (!savedKey ? builtInProxy : '');
-      const fallbackModel = effectiveProxy ? 'gemini-2.5-flash' : (DEFAULT_AI_MODEL || 'gemini-3-flash-preview');
+      const fallbackModel = effectiveProxy ? 'gemini-3-flash-preview' : (DEFAULT_AI_MODEL || 'gemini-3-flash-preview');
 
       return {
         apiKey: savedKey,
